@@ -1,0 +1,109 @@
+{
+  "brands": [
+    "Acer",
+    "Alcatel",
+    "Apple",
+    "Asus",
+    "BlackBerry",
+    "Celkon",
+    "Coolpad",
+    "Gionee",
+    "Google",
+    "HTC",
+    "Honor",
+    "Huawei",
+    "Infinix",
+    "Karbonn",
+    "LG",
+    "Lava",
+    "Lenovo",
+    "Meizu",
+    "Micromax",
+    "Microsoft",
+    "Motorola",
+    "Nokia",
+    "OnePlus",
+    "Oppo",
+    "Others",
+    "Panasonic",
+    "Realme",
+    "Samsung",
+    "Sony",
+    "Spice",
+    "Vivo",
+    "XOLO",
+    "Xiaomi",
+    "ZTE"
+  ],
+  "os": [
+    "Android",
+    "Others",
+    "Windows",
+    "iOS"
+  ],
+  "ranges": {
+    "screen_size": [
+      5.08,
+      30.71
+    ],
+    "rear_camera_mp": [
+      0.08,
+      48.0
+    ],
+    "front_camera_mp": [
+      0.0,
+      32.0
+    ],
+    "internal_memory": [
+      0.5,
+      1024.0
+    ],
+    "ram": [
+      0.25,
+      12.0
+    ],
+    "battery": [
+      500.0,
+      9720.0
+    ],
+    "weight": [
+      69.0,
+      855.0
+    ],
+    "release_year": [
+      2013.0,
+      2020.0
+    ],
+    "days_used": [
+      91.0,
+      1094.0
+    ]
+  },
+  "common_values": {
+    "ram": [
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0
+    ],
+    "internal_memory": [
+      0.5,
+      4.0,
+      8.0,
+      16.0,
+      24.0,
+      32.0,
+      64.0,
+      128.0,
+      256.0,
+      512.0,
+      1024.0
+    ]
+  }
+}

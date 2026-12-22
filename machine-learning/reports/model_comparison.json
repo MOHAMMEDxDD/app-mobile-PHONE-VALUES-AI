@@ -1,0 +1,95 @@
+{
+  "results": {
+    "Linear Regression": {
+      "cv": {
+        "MAE": 0.21387796885492205,
+        "RMSE": 0.28891730380830155,
+        "R2": 0.7630051605250161
+      },
+      "test": {
+        "MAE": 0.21873450667967625,
+        "RMSE": 0.29039456192219826,
+        "R2": 0.7401411500255173
+      },
+      "train": {
+        "MAE": 0.20955577422862703,
+        "RMSE": 0.2818854319946791,
+        "R2": 0.7744010643121615
+      },
+      "best_params": {},
+      "fit_seconds": 0.2
+    },
+    "KNN Regressor": {
+      "cv": {
+        "MAE": 0.20472781635018186,
+        "RMSE": 0.2753771549622349,
+        "R2": 0.7846982299879733
+      },
+      "test": {
+        "MAE": 0.21182194552389716,
+        "RMSE": 0.28439449966992003,
+        "R2": 0.7507684956415024
+      },
+      "train": {
+        "MAE": 0.0,
+        "RMSE": 0.0,
+        "R2": 1.0
+      },
+      "best_params": {
+        "model__n_neighbors": 15,
+        "model__p": 1,
+        "model__weights": "distance"
+      },
+      "fit_seconds": 5.7
+    },
+    "Decision Tree Regressor": {
+      "cv": {
+        "MAE": 0.21756821523860603,
+        "RMSE": 0.2879684440212369,
+        "R2": 0.7645592772488965
+      },
+      "test": {
+        "MAE": 0.21356903866946883,
+        "RMSE": 0.2736682739852437,
+        "R2": 0.7692140001098466
+      },
+      "train": {
+        "MAE": 0.19687271103788656,
+        "RMSE": 0.2557745365888455,
+        "R2": 0.8142595917839506
+      },
+      "best_params": {
+        "model__max_depth": 6,
+        "model__min_samples_leaf": 5,
+        "model__min_samples_split": 2
+      },
+      "fit_seconds": 7.0
+    },
+    "Random Forest Regressor": {
+      "cv": {
+        "MAE": 0.19611473386240671,
+        "RMSE": 0.2590947483827132,
+        "R2": 0.8094060971368711
+      },
+      "test": {
+        "MAE": 0.19036448155384045,
+        "RMSE": 0.2473679897771197,
+        "R2": 0.811440875446844
+      },
+      "train": {
+        "MAE": 0.11884722744274745,
+        "RMSE": 0.14984329995395623,
+        "R2": 0.9362520181462857
+      },
+      "best_params": {
+        "model__max_depth": 15,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 150
+      },
+      "fit_seconds": 61.1,
+      "generalisation_gap": -0.02932085823087938
+    }
+  },
+  "selected_model": "Random Forest Regressor"
+}

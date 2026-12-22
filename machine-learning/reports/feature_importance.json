@@ -1,0 +1,405 @@
+{
+  "note": "Importance describes what the model relies on, NOT causal effects.",
+  "models": {
+    "Linear Regression": {
+      "permutation_importance_mae_increase": [
+        {
+          "feature": "rear_camera_mp",
+          "importance": 0.07918183716520641,
+          "std": 0.0012691501375518214
+        },
+        {
+          "feature": "screen_size",
+          "importance": 0.06177741945932802,
+          "std": 0.004152378324168732
+        },
+        {
+          "feature": "front_camera_mp",
+          "importance": 0.060158377181916044,
+          "std": 0.004376848247790198
+        },
+        {
+          "feature": "ram",
+          "importance": 0.025111270664847928,
+          "std": 0.0021622430752593793
+        },
+        {
+          "feature": "weight",
+          "importance": 0.020547794791820027,
+          "std": 0.001963875739007191
+        },
+        {
+          "feature": "4g",
+          "importance": 0.010980891245102658,
+          "std": 0.0012175110624260879
+        },
+        {
+          "feature": "device_brand",
+          "importance": 0.010922001368318867,
+          "std": 0.002011923148041553
+        },
+        {
+          "feature": "os",
+          "importance": 0.004677576380319293,
+          "std": 0.001223672275584006
+        },
+        {
+          "feature": "internal_memory",
+          "importance": 0.0032184944104848455,
+          "std": 0.000999432711379163
+        },
+        {
+          "feature": "release_year",
+          "importance": 0.002613216725868478,
+          "std": 0.0005890265256684509
+        },
+        {
+          "feature": "5g",
+          "importance": 0.00033632419046861206,
+          "std": 0.0003688362633240467
+        },
+        {
+          "feature": "battery",
+          "importance": 9.066190527486916e-05,
+          "std": 5.185806310951832e-05
+        },
+        {
+          "feature": "days_used",
+          "importance": 3.6044510654476004e-06,
+          "std": 1.5858756938455952e-05
+        }
+      ]
+    },
+    "KNN Regressor": {
+      "permutation_importance_mae_increase": [
+        {
+          "feature": "rear_camera_mp",
+          "importance": 0.037096027184511965,
+          "std": 0.0019773795321090365
+        },
+        {
+          "feature": "front_camera_mp",
+          "importance": 0.01672617090395065,
+          "std": 0.0024128096434585526
+        },
+        {
+          "feature": "4g",
+          "importance": 0.012773528693898379,
+          "std": 0.0022796339377034523
+        },
+        {
+          "feature": "weight",
+          "importance": 0.011490325601308537,
+          "std": 0.0008403086958745406
+        },
+        {
+          "feature": "internal_memory",
+          "importance": 0.010956157656797055,
+          "std": 0.0018749427672811784
+        },
+        {
+          "feature": "screen_size",
+          "importance": 0.010464945052951997,
+          "std": 0.0015436086990473677
+        },
+        {
+          "feature": "battery",
+          "importance": 0.0069492783042099495,
+          "std": 0.0018443111151334993
+        },
+        {
+          "feature": "ram",
+          "importance": 0.002710882703334705,
+          "std": 0.0014276364181574563
+        },
+        {
+          "feature": "release_year",
+          "importance": 0.0017725300737742532,
+          "std": 0.0016457472525811209
+        },
+        {
+          "feature": "5g",
+          "importance": 0.001322078614663469,
+          "std": 0.0003879482588685695
+        },
+        {
+          "feature": "os",
+          "importance": 3.93576827355524e-06,
+          "std": 0.000405364490935498
+        },
+        {
+          "feature": "days_used",
+          "importance": -4.8322801540129356e-05,
+          "std": 0.001576909551674523
+        },
+        {
+          "feature": "device_brand",
+          "importance": -0.0007515382912752111,
+          "std": 0.0018915493864355049
+        }
+      ]
+    },
+    "Decision Tree Regressor": {
+      "permutation_importance_mae_increase": [
+        {
+          "feature": "rear_camera_mp",
+          "importance": 0.1222656819853696,
+          "std": 0.005196238098203358
+        },
+        {
+          "feature": "screen_size",
+          "importance": 0.1117225316596103,
+          "std": 0.008513433212252905
+        },
+        {
+          "feature": "internal_memory",
+          "importance": 0.10572121328687564,
+          "std": 0.004665793648247237
+        },
+        {
+          "feature": "weight",
+          "importance": 0.021788135137944763,
+          "std": 0.0024756465836344907
+        },
+        {
+          "feature": "battery",
+          "importance": 0.007535685199059494,
+          "std": 0.0009439518328480178
+        },
+        {
+          "feature": "os",
+          "importance": 0.005469365104465313,
+          "std": 0.0007929133717201052
+        },
+        {
+          "feature": "ram",
+          "importance": 0.004442327710045368,
+          "std": 0.0012341661736035522
+        },
+        {
+          "feature": "front_camera_mp",
+          "importance": 0.004272856526200397,
+          "std": 0.0011088190584278331
+        },
+        {
+          "feature": "4g",
+          "importance": 0.0005419547026049243,
+          "std": 0.0004370211806081167
+        },
+        {
+          "feature": "days_used",
+          "importance": 0.0001443387866377266,
+          "std": 0.00020656015427603314
+        },
+        {
+          "feature": "5g",
+          "importance": 0.0,
+          "std": 0.0
+        },
+        {
+          "feature": "release_year",
+          "importance": 0.0,
+          "std": 0.0
+        },
+        {
+          "feature": "device_brand",
+          "importance": -0.0004188607234100861,
+          "std": 0.00024206720202957007
+        }
+      ],
+      "impurity_importance_transformed_features": [
+        {
+          "feature": "num__screen_size",
+          "importance": 0.5067632508310805
+        },
+        {
+          "feature": "num__rear_camera_mp",
+          "importance": 0.2758173931997661
+        },
+        {
+          "feature": "num__internal_memory",
+          "importance": 0.15736285648544326
+        },
+        {
+          "feature": "num__weight",
+          "importance": 0.021072503257191736
+        },
+        {
+          "feature": "num__battery",
+          "importance": 0.01431460772216726
+        },
+        {
+          "feature": "num__ram",
+          "importance": 0.00955070225694189
+        },
+        {
+          "feature": "num__front_camera_mp",
+          "importance": 0.007168893586656521
+        },
+        {
+          "feature": "cat__os_Android",
+          "importance": 0.005546887376436446
+        },
+        {
+          "feature": "cat__device_brand_Honor",
+          "importance": 0.0009988254408718955
+        },
+        {
+          "feature": "cat__4g_no",
+          "importance": 0.0007821285387357829
+        },
+        {
+          "feature": "num__days_used",
+          "importance": 0.0006219513047087095
+        },
+        {
+          "feature": "num__release_year",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat__device_brand_Acer",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat__device_brand_Alcatel",
+          "importance": 0.0
+        },
+        {
+          "feature": "cat__device_brand_Apple",
+          "importance": 0.0
+        }
+      ]
+    },
+    "Random Forest Regressor": {
+      "permutation_importance_mae_increase": [
+        {
+          "feature": "rear_camera_mp",
+          "importance": 0.04634069765261744,
+          "std": 0.0009705801600728353
+        },
+        {
+          "feature": "screen_size",
+          "importance": 0.03555245638958333,
+          "std": 0.003350597172713159
+        },
+        {
+          "feature": "internal_memory",
+          "importance": 0.033712802209555935,
+          "std": 0.0023400777975398656
+        },
+        {
+          "feature": "front_camera_mp",
+          "importance": 0.02824912653561402,
+          "std": 0.0033496058584564594
+        },
+        {
+          "feature": "weight",
+          "importance": 0.023021716397139413,
+          "std": 0.0015586080074278036
+        },
+        {
+          "feature": "4g",
+          "importance": 0.020106792968647768,
+          "std": 0.002058604279740183
+        },
+        {
+          "feature": "battery",
+          "importance": 0.018455325246065014,
+          "std": 0.0026934768615629805
+        },
+        {
+          "feature": "ram",
+          "importance": 0.009127627210053812,
+          "std": 0.0010214875524563825
+        },
+        {
+          "feature": "release_year",
+          "importance": 0.0072415288583050075,
+          "std": 0.0010490046618258347
+        },
+        {
+          "feature": "5g",
+          "importance": 0.003035630688999541,
+          "std": 0.0003405418365505332
+        },
+        {
+          "feature": "device_brand",
+          "importance": 0.002268675748322213,
+          "std": 0.0009329253947062101
+        },
+        {
+          "feature": "days_used",
+          "importance": 0.0020731610491056983,
+          "std": 0.0008336958489580918
+        },
+        {
+          "feature": "os",
+          "importance": 0.0019934206205021064,
+          "std": 0.0008626278761533562
+        }
+      ],
+      "impurity_importance_transformed_features": [
+        {
+          "feature": "num__screen_size",
+          "importance": 0.1747987769202843
+        },
+        {
+          "feature": "num__battery",
+          "importance": 0.13897472288405838
+        },
+        {
+          "feature": "num__rear_camera_mp",
+          "importance": 0.11568347626655832
+        },
+        {
+          "feature": "num__weight",
+          "importance": 0.09429410227812497
+        },
+        {
+          "feature": "num__front_camera_mp",
+          "importance": 0.08796820681678409
+        },
+        {
+          "feature": "num__internal_memory",
+          "importance": 0.08277688099648235
+        },
+        {
+          "feature": "num__ram",
+          "importance": 0.04787732369741183
+        },
+        {
+          "feature": "cat__4g_yes",
+          "importance": 0.046585233937368575
+        },
+        {
+          "feature": "cat__4g_no",
+          "importance": 0.0401137560481356
+        },
+        {
+          "feature": "num__days_used",
+          "importance": 0.03504277947824999
+        },
+        {
+          "feature": "num__release_year",
+          "importance": 0.031764017381795656
+        },
+        {
+          "feature": "cat__os_Others",
+          "importance": 0.021118237244333177
+        },
+        {
+          "feature": "cat__os_Android",
+          "importance": 0.012160583956706005
+        },
+        {
+          "feature": "cat__5g_no",
+          "importance": 0.008840735456239335
+        },
+        {
+          "feature": "cat__5g_yes",
+          "importance": 0.008335277533809478
+        }
+      ]
+    }
+  }
+}

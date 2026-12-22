@@ -1,0 +1,57 @@
+{
+  "trained_at": "2026-12-19T21:01:05",
+  "selected_model": "Random Forest Regressor",
+  "selection": {
+    "selected": "Random Forest Regressor",
+    "comparable_candidates": [
+      "Random Forest Regressor"
+    ],
+    "notes": [],
+    "strategy": "Documented, automatic best-model selection.\n\nStrategy (applied on CROSS-VALIDATION results from the training set only):\n 1. Rank by CV MAE (primary criterion).\n 2. All models whose CV MAE is within `MAE_TOLERANCE` (2 %) of the best are\n    considered statistically comparable; among them the lowest CV RMSE wins.\n 3. Generalisation check on the untouched test set: the relative gap between\n    test MAE and CV MAE is reported; if it exceeds `MAX_GAP` (25 %) the model\n    is flagged and the next candidate is preferred.\nThe test set is never used to choose hyper-parameters or the model."
+  },
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "features": [
+    "device_brand",
+    "os",
+    "4g",
+    "5g",
+    "screen_size",
+    "rear_camera_mp",
+    "front_camera_mp",
+    "internal_memory",
+    "ram",
+    "battery",
+    "weight",
+    "release_year",
+    "days_used"
+  ],
+  "categorical": [
+    "device_brand",
+    "os",
+    "4g",
+    "5g"
+  ],
+  "numeric": [
+    "screen_size",
+    "rear_camera_mp",
+    "front_camera_mp",
+    "internal_memory",
+    "ram",
+    "battery",
+    "weight",
+    "release_year",
+    "days_used"
+  ],
+  "target": "normalized_used_price",
+  "target_description": "normalized_used_price: log-scale price index of the dataset (currency/normalisation undisclosed by the source)",
+  "train_rows": 2763,
+  "test_rows": 691,
+  "interval": {
+    "method": "5-fold out-of-fold absolute-residual quantile (split-conformal style)",
+    "alpha": 0.1,
+    "half_width_log_units": 0.3903507244434239,
+    "empirical_test_coverage": 0.91027496382055
+  },
+  "cv_folds": 5
+}

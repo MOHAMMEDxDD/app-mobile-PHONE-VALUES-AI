@@ -1,0 +1,231 @@
+{
+  "source_file": "used_device_data.csv",
+  "before": {
+    "rows": 3454,
+    "columns": [
+      "device_brand",
+      "os",
+      "screen_size",
+      "4g",
+      "5g",
+      "rear_camera_mp",
+      "front_camera_mp",
+      "internal_memory",
+      "ram",
+      "battery",
+      "weight",
+      "release_year",
+      "days_used",
+      "normalized_used_price",
+      "normalized_new_price"
+    ],
+    "dtypes": {
+      "device_brand": "str",
+      "os": "str",
+      "screen_size": "float64",
+      "4g": "str",
+      "5g": "str",
+      "rear_camera_mp": "float64",
+      "front_camera_mp": "float64",
+      "internal_memory": "float64",
+      "ram": "float64",
+      "battery": "float64",
+      "weight": "float64",
+      "release_year": "int64",
+      "days_used": "int64",
+      "normalized_used_price": "float64",
+      "normalized_new_price": "float64"
+    },
+    "missing": {
+      "device_brand": 0,
+      "os": 0,
+      "screen_size": 0,
+      "4g": 0,
+      "5g": 0,
+      "rear_camera_mp": 179,
+      "front_camera_mp": 2,
+      "internal_memory": 4,
+      "ram": 4,
+      "battery": 6,
+      "weight": 7,
+      "release_year": 0,
+      "days_used": 0,
+      "normalized_used_price": 0,
+      "normalized_new_price": 0
+    },
+    "duplicates": 0
+  },
+  "after": {
+    "rows": 3454,
+    "columns": [
+      "device_brand",
+      "os",
+      "screen_size",
+      "4g",
+      "5g",
+      "rear_camera_mp",
+      "front_camera_mp",
+      "internal_memory",
+      "ram",
+      "battery",
+      "weight",
+      "release_year",
+      "days_used",
+      "normalized_used_price",
+      "normalized_new_price"
+    ],
+    "dtypes": {
+      "device_brand": "str",
+      "os": "str",
+      "screen_size": "float64",
+      "4g": "str",
+      "5g": "str",
+      "rear_camera_mp": "float64",
+      "front_camera_mp": "float64",
+      "internal_memory": "float64",
+      "ram": "float64",
+      "battery": "float64",
+      "weight": "float64",
+      "release_year": "float64",
+      "days_used": "float64",
+      "normalized_used_price": "float64",
+      "normalized_new_price": "float64"
+    },
+    "missing": {
+      "device_brand": 0,
+      "os": 0,
+      "screen_size": 0,
+      "4g": 0,
+      "5g": 0,
+      "rear_camera_mp": 179,
+      "front_camera_mp": 2,
+      "internal_memory": 42,
+      "ram": 39,
+      "battery": 6,
+      "weight": 7,
+      "release_year": 0,
+      "days_used": 0,
+      "normalized_used_price": 0,
+      "normalized_new_price": 0
+    },
+    "duplicates": 0
+  },
+  "cleaning": {
+    "duplicates_removed": 0,
+    "invalid_values_set_to_nan": {
+      "screen_size": 0,
+      "rear_camera_mp": 0,
+      "front_camera_mp": 0,
+      "internal_memory": 38,
+      "ram": 35,
+      "battery": 0,
+      "weight": 0,
+      "release_year": 0,
+      "days_used": 0
+    }
+  },
+  "outliers_reported_not_removed": {
+    "screen_size": {
+      "lower": 8.739999999999998,
+      "upper": 19.3,
+      "n_outliers": 450
+    },
+    "rear_camera_mp": {
+      "lower": -7.0,
+      "upper": 25.0,
+      "n_outliers": 5
+    },
+    "front_camera_mp": {
+      "lower": -7.0,
+      "upper": 17.0,
+      "n_outliers": 221
+    },
+    "internal_memory": {
+      "lower": -56.0,
+      "upper": 136.0,
+      "n_outliers": 138
+    },
+    "ram": {
+      "lower": 4.0,
+      "upper": 4.0,
+      "n_outliers": 600
+    },
+    "battery": {
+      "lower": -750.0,
+      "upper": 6850.0,
+      "n_outliers": 77
+    },
+    "weight": {
+      "lower": 77.5,
+      "upper": 249.5,
+      "n_outliers": 368
+    },
+    "release_year": {
+      "lower": 2008.0,
+      "upper": 2024.0,
+      "n_outliers": 0
+    },
+    "days_used": {
+      "lower": 30.625,
+      "upper": 1371.625,
+      "n_outliers": 0
+    },
+    "normalized_used_price": {
+      "lower": 2.9512771200000008,
+      "upper": 5.838353739999999,
+      "n_outliers": 85
+    }
+  },
+  "features_used": [
+    "device_brand",
+    "os",
+    "4g",
+    "5g",
+    "screen_size",
+    "rear_camera_mp",
+    "front_camera_mp",
+    "internal_memory",
+    "ram",
+    "battery",
+    "weight",
+    "release_year",
+    "days_used"
+  ],
+  "target": "normalized_used_price",
+  "excluded_from_features": [
+    "normalized_new_price"
+  ],
+  "split": {
+    "train_rows": 2763,
+    "test_rows": 691,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "missing_after_cleaning(handled in ML pipeline by median/mode imputation)": {
+    "device_brand": 0,
+    "os": 0,
+    "screen_size": 0,
+    "4g": 0,
+    "5g": 0,
+    "rear_camera_mp": 179,
+    "front_camera_mp": 2,
+    "internal_memory": 42,
+    "ram": 39,
+    "battery": 6,
+    "weight": 7,
+    "release_year": 0,
+    "days_used": 0,
+    "normalized_used_price": 0,
+    "normalized_new_price": 0
+  },
+  "target_stats": {
+    "count": 3454.0,
+    "mean": 4.3647,
+    "std": 0.5889,
+    "min": 1.5369,
+    "25%": 4.0339,
+    "50%": 4.4051,
+    "75%": 4.7557,
+    "max": 6.6194
+  }
+}
